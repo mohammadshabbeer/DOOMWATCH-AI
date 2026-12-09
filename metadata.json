@@ -1,0 +1,6 @@
+{
+  "name": "AI-driven Satellite Imagery Analysis and Change Detection",
+  "description": "AI-driven satellite image analysis and change detection platform combining Classical AI/ML and Variational Quantum Machine Learning for multi-spectral remote sensing, geospatial intelligence, and anomaly monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
