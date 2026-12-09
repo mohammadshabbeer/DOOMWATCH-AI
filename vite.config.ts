@@ -7,8 +7,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   return {
     // Required for GitHub Pages deployment
-    base: '/DOOMWATCH-AI/',
-
+base: process.env.VERCEL ? '/' : '/DOOMWATCH-AI/',
     plugins: [react(), tailwindcss()],
 
     resolve: {
