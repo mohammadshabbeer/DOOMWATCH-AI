@@ -7,7 +7,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   return {
     // Required for GitHub Pages deployment
-    base: '/ai-driven-satellite-imagery-analysis---change-detection/',
+    base: '/DOOMWATCH-AI/',
 
     plugins: [react(), tailwindcss()],
 
