@@ -38,7 +38,7 @@ import {
   DEMO_RIVER_REPORT,
   DEMO_WEATHER_REPORT,
   FLOOD_MONITORING_REGIONS,
-} from './data/floodRegions';
+} from "./data/floodRegions.ts";
 import { runFloodPredictionEngine } from './utils/floodPredictionEngine';
 import { generateComprehensiveFloodReportPdf } from './utils/pdfReportGenerator';
 import { floodApi, PlatformConnectorStatus } from './services/floodApi';
